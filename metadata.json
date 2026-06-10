@@ -1,0 +1,6 @@
+{
+  "name": "SustainAI",
+  "description": "An Agentic Sustainability Intelligence Platform for Agriculture and Ecosystem Health",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
